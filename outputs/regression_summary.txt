@@ -1,8 +1,0 @@
-=== Model: Area Yield Index ~ NDVI (two-way FE, clustered SE) ===
-
-NDVI coefficient (beta): 190.885
-p-value: 0.0549
-=> Marginally significant at the 5% level (significant at 10% level).
-
-R-squared (overall): 0.4400245
-R-squared (within):  0.1175415
