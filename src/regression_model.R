@@ -119,4 +119,3 @@ write.csv(tidy_out, "../outputs/model2_coefficients.csv", row.names = FALSE)
 # ---- Exporting the disagreement table to a file too ----
 
 write.csv(disagreement_table, "../outputs/model2_disagreement_table.csv", row.names = FALSE)
-

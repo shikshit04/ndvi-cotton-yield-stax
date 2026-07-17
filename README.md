@@ -4,7 +4,7 @@
 
 This project is part of a broader set of materials exploring index insurance and remote sensing, 
 alongside the [rainfall-vegetation-comovement](https://github.com/shikshit04/rainfall-vegetation-comovement) 
-repo and an [ArcGIS StoryMap](https://arcg.is/0Xjn5W3) covering the same basis-risk concept visually with 
+repo and an [ArcGIS StoryMap](https://arcg.is/0vnzHL0) covering the same basis-risk concept visually with 
 satellite imagery and GIS tools.
 
 ## Background: how row-crop area insurance actually works
